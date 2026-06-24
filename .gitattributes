@@ -1,0 +1,23 @@
+# Normalize line endings on commit, let git handle checkout per-platform.
+* text=auto eol=lf
+
+# Godot scenes/scripts are text
+*.tscn text
+*.tres text
+*.gd text
+*.cs text
+*.csproj text
+*.sln text
+*.gdshader text
+
+# Treat binaries as binaries
+*.png binary
+*.jpg binary
+*.webp binary
+*.ogg binary
+*.wav binary
+*.blend binary
+
+# Godot scene merge driver (optional, helps reduce .tscn merge conflicts)
+*.tscn merge=union
+*.tres merge=union

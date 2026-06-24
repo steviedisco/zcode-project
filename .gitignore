@@ -1,0 +1,24 @@
+# Godot 4.x
+.godot/
+*.tmp
+/config/preset_data.cfg
+
+# Import cache
+.import/
+
+# Mono/.NET build output
+.mono/
+/data/
+obj/
+bin/
+BuildFiles/
+*.csproj.user
+*.sln.DotSettings.user
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor backups
+*~
+*.swp
